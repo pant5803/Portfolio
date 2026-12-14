@@ -28,7 +28,7 @@ const EmailSection = () => {
           <Link href="https://github.com/pant5803">
             <Image src={GithubIcon} alt="Github Icon" />
           </Link>
-          <Link href="https://www.linkedin.com/in/toshit-pant-938b0a256/">
+          <Link href="https://www.linkedin.com/in/toshit-pant-0ba3a6456">
             <Image src={LinkedinIcon} alt="Linkedin Icon" />
           </Link>
         </div>
