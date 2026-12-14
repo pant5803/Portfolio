@@ -16,9 +16,9 @@ const achievementsList = [
     postfix: "+",
   },
   {
-    metric: "CodeForces",
-    value: "1500",
-    postfix: "+",
+    metric: "GPA",
+    value: "8.3",
+    postfix: " ",
   },
   {
     metric: "Leetcode",

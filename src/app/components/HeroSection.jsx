@@ -21,23 +21,13 @@ const HeroSection = () => {
             </span>
             <br></br>
             <TypeAnimation
-              sequence={[
-                "Toshit Pant",
-                1000,
-                "Web Developer",
-                1000,
-                "Competitive Programmer",
-                1000,
-                "Tech-Enthusiast",
-                1000,
-              ]}
+              sequence={["Toshit Pant", 1000, "SWE-1 at Meesho", 1000]}
               wrapper="span"
               speed={50}
               repeat={Infinity}
             />
           </h1>
           <p className="text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl">
-            Passionate Full Stack Web Dev Intern @ Techplement | Enthusiastic
             CSE UG @ IIITDMJ | Lifelong Learner | Tech Enthusiast
           </p>
           <div>
